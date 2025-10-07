@@ -1,0 +1,163 @@
+<p><!DOCTYPE html> <html lang=&quot;en&quot;> <head>  <meta charset=&quot;UTF-8&quot;>  <meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;>  <title>Sakura Anime - Classic Japanese Culture &amp; Anime</title>  <style>  body {  box-sizing: border-box;  margin: 0;  padding: 0;  font-family: 'Georgia', serif;  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);  color: #f4f4f4;  min-height: 100vh;  }</p>
+
+<p> .header {  background: linear-gradient(90deg, #8b0000 0%, #dc143c 50%, #8b0000 100%);  padding: 20px 0;  text-align: center;  border-bottom: 3px solid #ffd700;  position: relative;  overflow: hidden;  }</p>
+
+<p> .header::before {  content: '';  position: absolute;  top: 0;  left: 0;  right: 0;  bottom: 0;  background: url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><circle cx=&quot;20&quot; cy=&quot;20&quot; r=&quot;2&quot; fill=&quot;%23ffd700&quot; opacity=&quot;0.3&quot;/><circle cx=&quot;80&quot; cy=&quot;30&quot; r=&quot;1.5&quot; fill=&quot;%23ffd700&quot; opacity=&quot;0.4&quot;/><circle cx=&quot;60&quot; cy=&quot;70&quot; r=&quot;2.5&quot; fill=&quot;%23ffd700&quot; opacity=&quot;0.2&quot;/><circle cx=&quot;30&quot; cy=&quot;80&quot; r=&quot;1&quot; fill=&quot;%23ffd700&quot; opacity=&quot;0.5&quot;/></svg>') repeat;  animation: sparkle 3s ease-in-out infinite;  }</p>
+
+<p> @keyframes sparkle {  0%, 100% { opacity: 0.3; }  50% { opacity: 0.8; }  }</p>
+
+<p> .logo {  font-size: 3rem;  font-weight: bold;  color: #ffd700;  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);  margin-bottom: 10px;  position: relative;  z-index: 1;  }</p>
+
+<p> .tagline {  font-size: 1.2rem;  color: #f4f4f4;  font-style: italic;  position: relative;  z-index: 1;  }</p>
+
+<p> .nav {  background: rgba(0,0,0,0.8);  padding: 15px 0;  text-align: center;  border-bottom: 2px solid #ffd700;  }</p>
+
+<p> .nav-links {  display: flex;  justify-content: center;  gap: 40px;  flex-wrap: wrap;  }</p>
+
+<p> .nav-link {  color: #ffd700;  text-decoration: none;  font-size: 1.1rem;  padding: 10px 20px;  border: 2px solid transparent;  border-radius: 25px;  transition: all 0.3s ease;  background: linear-gradient(45deg, transparent, transparent);  }</p>
+
+<p> .nav-link:hover {  border-color: #ffd700;  background: linear-gradient(45deg, rgba(255,215,0,0.1), rgba(220,20,60,0.1));  transform: translateY(-2px);  box-shadow: 0 4px 8px rgba(255,215,0,0.3);  }</p>
+
+<p> .container {  max-width: 1200px;  margin: 0 auto;  padding: 40px 20px;  }</p>
+
+<p> .hero-section {  text-align: center;  margin-bottom: 60px;  padding: 40px;  background: linear-gradient(135deg, rgba(139,0,0,0.3), rgba(220,20,60,0.3));  border-radius: 20px;  border: 2px solid #ffd700;  position: relative;  overflow: hidden;  }</p>
+
+<p> .hero-section::before {  content: '&#55357;&#56408;';  position: absolute;  font-size: 4rem;  top: 20px;  right: 30px;  opacity: 0.4;  animation: float 3s ease-in-out infinite;  }</p>
+
+<p> .hero-section::after {  content: '&#55358;&#56695;';  position: absolute;  font-size: 3rem;  bottom: 20px;  left: 30px;  opacity: 0.4;  animation: float 3s ease-in-out infinite reverse;  }</p>
+
+<p> @keyframes float {  0%, 100% { transform: translateY(0px); }  50% { transform: translateY(-10px); }  }</p>
+
+<p> .hero-title {  font-size: 2.5rem;  color: #ffd700;  margin-bottom: 20px;  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);  }</p>
+
+<p> .hero-text {  font-size: 1.3rem;  line-height: 1.6;  color: #f4f4f4;  max-width: 800px;  margin: 0 auto;  }</p>
+
+<p> .sections {  display: grid;  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));  gap: 30px;  margin-bottom: 40px;  }</p>
+
+<p> .section-card {  background: linear-gradient(135deg, rgba(22,33,62,0.8), rgba(15,52,96,0.8));  padding: 30px;  border-radius: 15px;  border: 2px solid #ffd700;  transition: all 0.3s ease;  position: relative;  overflow: hidden;  }</p>
+
+<p> .section-card:hover {  transform: translateY(-5px);  box-shadow: 0 10px 25px rgba(255,215,0,0.3);  border-color: #dc143c;  }</p>
+
+<p> .section-card::before {  content: '';  position: absolute;  top: -50%;  left: -50%;  width: 200%;  height: 200%;  background: linear-gradient(45deg, transparent, rgba(255,215,0,0.1), transparent);  transform: rotate(45deg);  transition: all 0.5s ease;  opacity: 0;  }</p>
+
+<p> .section-card:hover::before {  opacity: 1;  animation: shimmer 1s ease-in-out;  }</p>
+
+<p> @keyframes shimmer {  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }  100% { transform: translateX(100%) translateY(100%) rotate(45deg); }  }</p>
+
+<p> .section-icon {  font-size: 3rem;  margin-bottom: 15px;  display: block;  }</p>
+
+<p> .section-title {  font-size: 1.8rem;  color: #ffd700;  margin-bottom: 15px;  position: relative;  z-index: 1;  }</p>
+
+<p> .section-text {  color: #f4f4f4;  line-height: 1.6;  position: relative;  z-index: 1;  }</p>
+
+<p> .featured-anime {  background: linear-gradient(135deg, rgba(139,0,0,0.4), rgba(220,20,60,0.4));  padding: 40px;  border-radius: 20px;  border: 2px solid #ffd700;  margin-bottom: 40px;  }</p>
+
+<p> .featured-title {  font-size: 2rem;  color: #ffd700;  text-align: center;  margin-bottom: 30px;  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);  }</p>
+
+<p> .anime-grid {  display: grid;  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  gap: 25px;  }</p>
+
+<p> .anime-card {  background: rgba(0,0,0,0.6);  padding: 20px;  border-radius: 10px;  border: 1px solid #ffd700;  text-align: center;  transition: all 0.3s ease;  position: relative;  overflow: hidden;  }</p>
+
+<p> .anime-card.premium {  background: linear-gradient(135deg, rgba(139,0,0,0.4), rgba(220,20,60,0.4));  border: 2px solid #ffd700;  }</p>
+
+<p> .anime-card.premium::before {  content: '&#55357;&#56401;';  position: absolute;  top: 10px;  right: 10px;  font-size: 1.2rem;  opacity: 0.7;  }</p>
+
+<p> .anime-card:hover {  transform: scale(1.05);  border-color: #dc143c;  box-shadow: 0 8px 20px rgba(255,215,0,0.4);  }</p>
+
+<p> .anime-emoji {  font-size: 4rem;  margin-bottom: 15px;  display: block;  }</p>
+
+<p> .anime-name {  font-size: 1.3rem;  color: #ffd700;  margin-bottom: 10px;  font-weight: bold;  }</p>
+
+<p> .anime-genre {  color: #f4f4f4;  font-style: italic;  margin-bottom: 10px;  }</p>
+
+<p> .anime-rating {  color: #ffd700;  font-size: 0.9rem;  margin-bottom: 8px;  font-weight: bold;  }</p>
+
+<p> .anime-year {  color: #ccc;  font-size: 0.8rem;  opacity: 0.8;  }</p>
+
+<p> .footer {  background: linear-gradient(90deg, #8b0000 0%, #dc143c 50%, #8b0000 100%);  padding: 30px 0;  text-align: center;  border-top: 3px solid #ffd700;  margin-top: 60px;  }</p>
+
+<p> .footer-content {  color: #f4f4f4;  font-size: 1.1rem;  }</p>
+
+<p> .creator-credit {  color: #ffd700;  font-style: italic;  font-weight: bold;  margin-top: 10px;  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);  animation: glow 2s ease-in-out infinite alternate;  }</p>
+
+<p> @keyframes glow {  from { text-shadow: 1px 1px 2px rgba(0,0,0,0.7), 0 0 5px rgba(255,215,0,0.3); }  to { text-shadow: 1px 1px 2px rgba(0,0,0,0.7), 0 0 15px rgba(255,215,0,0.6); }  }</p>
+
+<p> .premium-features {  background: linear-gradient(135deg, rgba(15,52,96,0.6), rgba(22,33,62,0.6));  padding: 40px;  border-radius: 20px;  border: 2px solid #ffd700;  margin-bottom: 40px;  }</p>
+
+<p> .premium-title {  font-size: 2rem;  color: #ffd700;  text-align: center;  margin-bottom: 30px;  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);  }</p>
+
+<p> .features-grid {  display: grid;  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  gap: 25px;  }</p>
+
+<p> .feature-card {  background: rgba(0,0,0,0.4);  padding: 25px;  border-radius: 15px;  border: 1px solid #ffd700;  text-align: center;  transition: all 0.3s ease;  }</p>
+
+<p> .feature-card:hover {  transform: translateY(-5px);  border-color: #dc143c;  box-shadow: 0 10px 25px rgba(255,215,0,0.3);  }</p>
+
+<p> .feature-icon {  font-size: 3rem;  margin-bottom: 15px;  display: block;  }</p>
+
+<p> .feature-title {  font-size: 1.3rem;  color: #ffd700;  margin-bottom: 10px;  font-weight: bold;  }</p>
+
+<p> .feature-text {  color: #f4f4f4;  line-height: 1.5;  font-size: 0.95rem;  }</p>
+
+<p> .character-showcase {  background: linear-gradient(135deg, rgba(22,33,62,0.6), rgba(15,52,96,0.6));  padding: 40px;  border-radius: 20px;  border: 2px solid #ffd700;  margin-bottom: 40px;  }</p>
+
+<p> .character-title {  font-size: 2rem;  color: #ffd700;  text-align: center;  margin-bottom: 30px;  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);  }</p>
+
+<p> .character-grid {  display: grid;  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));  gap: 25px;  }</p>
+
+<p> .character-card {  background: linear-gradient(135deg, rgba(139,0,0,0.3), rgba(220,20,60,0.3));  padding: 25px;  border-radius: 15px;  border: 2px solid #ffd700;  text-align: center;  transition: all 0.3s ease;  position: relative;  overflow: hidden;  }</p>
+
+<p> .character-card:hover {  transform: translateY(-8px) scale(1.02);  border-color: #dc143c;  box-shadow: 0 15px 30px rgba(255,215,0,0.4);  }</p>
+
+<p> .character-card::before {  content: '';  position: absolute;  top: -50%;  left: -50%;  width: 200%;  height: 200%;  background: linear-gradient(45deg, transparent, rgba(255,215,0,0.1), transparent);  transform: rotate(45deg);  transition: all 0.5s ease;  opacity: 0;  }</p>
+
+<p> .character-card:hover::before {  opacity: 1;  animation: shimmer 1s ease-in-out;  }</p>
+
+<p> .character-emoji {  font-size: 4rem;  margin-bottom: 15px;  display: block;  position: relative;  z-index: 1;  }</p>
+
+<p> .character-name {  font-size: 1.4rem;  color: #ffd700;  margin-bottom: 8px;  font-weight: bold;  position: relative;  z-index: 1;  }</p>
+
+<p> .character-series {  color: #dc143c;  font-style: italic;  margin-bottom: 10px;  font-size: 0.9rem;  font-weight: bold;  position: relative;  z-index: 1;  }</p>
+
+<p> .character-desc {  color: #f4f4f4;  line-height: 1.5;  font-size: 0.95rem;  position: relative;  z-index: 1;  }</p>
+
+<p> .social-links {  margin-top: 20px;  display: flex;  justify-content: center;  gap: 20px;  }</p>
+
+<p> .social-link {  font-size: 2rem;  text-decoration: none;  transition: transform 0.3s ease;  }</p>
+
+<p> .social-link:hover {  transform: scale(1.2) rotate(10deg);  }</p>
+
+<p> @media (max-width: 768px) {  .logo {  font-size: 2rem;  }    .nav-links {  gap: 20px;  }    .hero-title {  font-size: 2rem;  }    .sections {  grid-template-columns: 1fr;  }    .container {  padding: 20px 10px;  }  }  </style> </head> <body>  <header class=&quot;header&quot;>  <div class=&quot;logo&quot;>&#26716; Sakura Anime &#26716;</div>  <div class=&quot;tagline&quot;>Where Classic Japan Meets Modern Anime</div>  </header></p>
+
+<p> <nav class=&quot;nav&quot;>  <div class=&quot;nav-links&quot;>  <a href=&quot;#home&quot; class=&quot;nav-link&quot;>&#55356;&#57312; Home</a>  <a href=&quot;#anime&quot; class=&quot;nav-link&quot;>&#55356;&#57228; Anime</a>  <a href=&quot;#characters&quot; class=&quot;nav-link&quot;>&#55357;&#56420; Characters</a>  <a href=&quot;#culture&quot; class=&quot;nav-link&quot;>&#9961;&#65039; Culture</a>  <a href=&quot;#reviews&quot; class=&quot;nav-link&quot;>&#55357;&#56541; Reviews</a>  <a href=&quot;#community&quot; class=&quot;nav-link&quot;>&#55357;&#56421; Community</a>  </div>  </nav></p>
+
+<p> <div class=&quot;container&quot;>  <section class=&quot;hero-section&quot;>  <h1 class=&quot;hero-title&quot;>Welcome to the World of Anime</h1>  <p class=&quot;hero-text&quot;>  Discover the rich tapestry of Japanese animation through the lens of traditional culture.   From ancient samurai tales to modern slice-of-life stories, explore how anime preserves   and celebrates Japan's beautiful heritage while creating new legends for generations to come. </p>  </section></p>
+
+<p> <div class=&quot;sections&quot;>  <div class=&quot;section-card&quot;>  <span class=&quot;section-icon&quot;>&#55356;&#57228;</span>  <h2 class=&quot;section-title&quot;>Traditional Anime</h2>  <p class=&quot;section-text&quot;>  Explore anime that draws inspiration from Japan's rich history, featuring samurai,   geishas, and ancient folklore. These stories blend traditional values with stunning animation. </p>  </div></p>
+
+<p> <div class=&quot;section-card&quot;>  <span class=&quot;section-icon&quot;>&#9961;&#65039;</span>  <h2 class=&quot;section-title&quot;>Cultural Heritage</h2>  <p class=&quot;section-text&quot;>  Learn about Japanese customs, festivals, and traditions as portrayed in anime.   Discover how modern stories keep ancient culture alive for new generations. </p>  </div></p>
+
+<p> <div class=&quot;section-card&quot;>  <span class=&quot;section-icon&quot;>&#55356;&#57144;</span>  <h2 class=&quot;section-title&quot;>Seasonal Stories</h2>  <p class=&quot;section-text&quot;>  Experience the beauty of Japan's seasons through anime that celebrates cherry blossoms,   summer festivals, autumn leaves, and winter snow. </p>  </div></p>
+
+<p> <div class=&quot;section-card&quot;>  <span class=&quot;section-icon&quot;>&#55357;&#56830;</span>  <h2 class=&quot;section-title&quot;>Regional Tales</h2>  <p class=&quot;section-text&quot;>  Journey through different regions of Japan via anime set in various prefectures,   each with unique dialects, foods, and local traditions. </p>  </div>  </div></p>
+
+<p> <section class=&quot;featured-anime&quot;>  <h2 class=&quot;featured-title&quot;>Featured Classic-Inspired Anime</h2>  <div class=&quot;anime-grid&quot;>  <div class=&quot;anime-card premium&quot;>  <span class=&quot;anime-emoji&quot;>&#9876;&#65039;</span>  <div class=&quot;anime-name&quot;>Samurai Chronicles</div>  <div class=&quot;anime-genre&quot;>Historical Action</div>  <div class=&quot;anime-rating&quot;>&#11088;&#11088;&#11088;&#11088;&#11088; 9.2/10</div>  <div class=&quot;anime-year&quot;>2024 &bull; 24 Episodes</div>  </div>  <div class=&quot;anime-card premium&quot;>  <span class=&quot;anime-emoji&quot;>&#55356;&#57326;</span>  <div class=&quot;anime-name&quot;>Lantern Festival</div>  <div class=&quot;anime-genre&quot;>Slice of Life</div>  <div class=&quot;anime-rating&quot;>&#11088;&#11088;&#11088;&#11088;&#11088; 8.9/10</div>  <div class=&quot;anime-year&quot;>2024 &bull; 12 Episodes</div>  </div>  <div class=&quot;anime-card premium&quot;>  <span class=&quot;anime-emoji&quot;>&#55357;&#56329;</span>  <div class=&quot;anime-name&quot;>Dragon's Temple</div>  <div class=&quot;anime-genre&quot;>Fantasy Adventure</div>  <div class=&quot;anime-rating&quot;>&#11088;&#11088;&#11088;&#11088;&#11088; 9.5/10</div>  <div class=&quot;anime-year&quot;>2024 &bull; 36 Episodes</div>  </div>  <div class=&quot;anime-card premium&quot;>  <span class=&quot;anime-emoji&quot;>&#55356;&#57261;</span>  <div class=&quot;anime-name&quot;>Kabuki Dreams</div>  <div class=&quot;anime-genre&quot;>Drama Romance</div>  <div class=&quot;anime-rating&quot;>&#11088;&#11088;&#11088;&#11088;&#11088; 8.7/10</div>  <div class=&quot;anime-year&quot;>2024 &bull; 18 Episodes</div>  </div>  <div class=&quot;anime-card premium&quot;>  <span class=&quot;anime-emoji&quot;>&#55356;&#57098;</span>  <div class=&quot;anime-name&quot;>Waves of Edo</div>  <div class=&quot;anime-genre&quot;>Historical Drama</div>  <div class=&quot;anime-rating&quot;>&#11088;&#11088;&#11088;&#11088;&#11088; 9.1/10</div>  <div class=&quot;anime-year&quot;>2024 &bull; 26 Episodes</div>  </div>  <div class=&quot;anime-card premium&quot;>  <span class=&quot;anime-emoji&quot;>&#55356;&#57227;</span>  <div class=&quot;anime-name&quot;>Bamboo Spirits</div>  <div class=&quot;anime-genre&quot;>Supernatural Mystery</div>  <div class=&quot;anime-rating&quot;>&#11088;&#11088;&#11088;&#11088;&#11088; 8.8/10</div>  <div class=&quot;anime-year&quot;>2024 &bull; 20 Episodes</div>  </div>  </div>  </section></p>
+
+<p> <section class=&quot;character-showcase&quot;>  <h2 class=&quot;character-title&quot;>Iconic Anime Characters</h2>  <div class=&quot;character-grid&quot;>  <div class=&quot;character-card&quot;>  <span class=&quot;character-emoji&quot;>&#55358;&#56695;</span>  <h3 class=&quot;character-name&quot;>Ninja Master Akira</h3>  <p class=&quot;character-series&quot;>From: Shadow Legends</p>  <p class=&quot;character-desc&quot;>A legendary shinobi who protects ancient scrolls</p>  </div>  <div class=&quot;character-card&quot;>  <span class=&quot;character-emoji&quot;>&#55357;&#56408;</span>  <h3 class=&quot;character-name&quot;>Princess Sakura</h3>  <p class=&quot;character-series&quot;>From: Cherry Blossom Tales</p>  <p class=&quot;character-desc&quot;>Royal guardian of the sacred cherry tree</p>  </div>  <div class=&quot;character-card&quot;>  <span class=&quot;character-emoji&quot;>&#9876;&#65039;</span>  <h3 class=&quot;character-name&quot;>Samurai Takeshi</h3>  <p class=&quot;character-series&quot;>From: Blade of Honor</p>  <p class=&quot;character-desc&quot;>Last warrior of the ancient sword school</p>  </div>  <div class=&quot;character-card&quot;>  <span class=&quot;character-emoji&quot;>&#55358;&#56793;&#8205;&#9792;&#65039;</span>  <h3 class=&quot;character-name&quot;>Miko Yuki</h3>  <p class=&quot;character-series&quot;>From: Shrine Maiden Chronicles</p>  <p class=&quot;character-desc&quot;>Mystical priestess with healing powers</p>  </div>  <div class=&quot;character-card&quot;>  <span class=&quot;character-emoji&quot;>&#55357;&#56378;</span>  <h3 class=&quot;character-name&quot;>Wolf Spirit Hana</h3>  <p class=&quot;character-series&quot;>From: Forest Guardians</p>  <p class=&quot;character-desc&quot;>Shape-shifter protecting nature's balance</p>  </div>  <div class=&quot;character-card&quot;>  <span class=&quot;character-emoji&quot;>&#55356;&#57261;</span>  <h3 class=&quot;character-name&quot;>Kabuki Master Ren</h3>  <p class=&quot;character-series&quot;>From: Theater of Dreams</p>  <p class=&quot;character-desc&quot;>Performer who brings masks to life</p>  </div>  </div>  </section></p>
+
+<p> <section class=&quot;premium-features&quot;>  <h2 class=&quot;premium-title&quot;>Premium Experience</h2>  <div class=&quot;features-grid&quot;>  <div class=&quot;feature-card&quot;>  <span class=&quot;feature-icon&quot;>&#55356;&#57260;</span>  <h3 class=&quot;feature-title&quot;>HD Streaming</h3>  <p class=&quot;feature-text&quot;>Watch in crystal-clear 4K quality with Dolby Atmos sound</p>  </div>  <div class=&quot;feature-card&quot;>  <span class=&quot;feature-icon&quot;>&#55357;&#56561;</span>  <h3 class=&quot;feature-title&quot;>Multi-Device</h3>  <p class=&quot;feature-text&quot;>Seamless viewing across all your devices with sync</p>  </div>  <div class=&quot;feature-card&quot;>  <span class=&quot;feature-icon&quot;>&#55356;&#57104;</span>  <h3 class=&quot;feature-title&quot;>Global Library</h3>  <p class=&quot;feature-text&quot;>Access to 10,000+ anime titles from Japan and worldwide</p>  </div>  <div class=&quot;feature-card&quot;>  <span class=&quot;feature-icon&quot;>&#55356;&#57228;</span>  <h3 class=&quot;feature-title&quot;>Cultural Insights</h3>  <p class=&quot;feature-text&quot;>Expert commentary on Japanese culture and traditions</p>  </div>  </div>  </section>  </div></p>
+
+<p> <footer class=&quot;footer&quot;>  <div class=&quot;footer-content&quot;>  <p>&copy; 2024 Sakura Anime - Preserving Japanese Culture Through Animation</p>  <p class=&quot;creator-credit&quot;>&#10024; Crafted with passion by Nima Pak &#10024;</p>  <div class=&quot;social-links&quot;>  <a href=&quot;#&quot; class=&quot;social-link&quot;>&#55356;&#57144;</a>  <a href=&quot;#&quot; class=&quot;social-link&quot;>&#9961;&#65039;</a>  <a href=&quot;#&quot; class=&quot;social-link&quot;>&#55356;&#57228;</a>  <a href=&quot;#&quot; class=&quot;social-link&quot;>&#55356;&#57326;</a>  </div>  </div>  </footer></p>
+
+<p> <script>  // Smooth scrolling for navigation links  document.querySelectorAll('.nav-link').forEach(link => {  link.addEventListener('click', function(e) {  e.preventDefault();  const targetId = this.getAttribute('href').substring(1);  const targetElement = document.getElementById(targetId);    if (targetElement) {  targetElement.scrollIntoView({  behavior: 'smooth',  block: 'start'  });  }  });  });</p>
+
+<p> // Add interactive hover effects to anime cards  document.querySelectorAll('.anime-card').forEach(card => {  card.addEventListener('mouseenter', function() {  if (this.classList.contains('premium')) {  this.style.background = 'linear-gradient(135deg, rgba(139,0,0,0.6), rgba(220,20,60,0.6))';  } else {  this.style.background = 'linear-gradient(135deg, rgba(139,0,0,0.3), rgba(220,20,60,0.3))';  }  });    card.addEventListener('mouseleave', function() {  if (this.classList.contains('premium')) {  this.style.background = 'linear-gradient(135deg, rgba(139,0,0,0.4), rgba(220,20,60,0.4))';  } else {  this.style.background = 'rgba(0,0,0,0.6)';  }  });</p>
+
+<p> // Add click functionality for anime details  card.addEventListener('click', function() {  const animeName = this.querySelector('.anime-name').textContent;  const animeGenre = this.querySelector('.anime-genre').textContent;  const animeRating = this.querySelector('.anime-rating') ? this.querySelector('.anime-rating').textContent : 'Not rated';    alert(&#96;&#55356;&#57228; ${animeName}\n\nGenre: ${animeGenre}\nRating: ${animeRating}\n\nThis would open the detailed anime page with episodes, reviews, and streaming options!&#96;);  });  });</p>
+
+<p> // Add interactive effects to character cards  document.querySelectorAll('.character-card').forEach(card => {  card.addEventListener('mouseenter', function() {  this.style.background = 'linear-gradient(135deg, rgba(139,0,0,0.5), rgba(220,20,60,0.5))';  });    card.addEventListener('mouseleave', function() {  this.style.background = 'linear-gradient(135deg, rgba(139,0,0,0.3), rgba(220,20,60,0.3))';  });</p>
+
+<p> // Add click functionality for character details  card.addEventListener('click', function() {  const characterName = this.querySelector('.character-name').textContent;  const characterSeries = this.querySelector('.character-series').textContent;  const characterDesc = this.querySelector('.character-desc').textContent;    alert(&#96;&#11088; ${characterName}\n\n${characterSeries}\n\n${characterDesc}\n\nThis would open the character profile with backstory, abilities, and favorite episodes!&#96;);  });  });</p>
+
+<p> // Add click functionality to section cards  document.querySelectorAll('.section-card').forEach(card => {  card.addEventListener('click', function() {  const title = this.querySelector('.section-title').textContent;  alert(&#96;Exploring ${title}! This would take you to a detailed section about ${title.toLowerCase()}.&#96;);  });  });</p>
+
+<p> // Add parallax effect to hero section  window.addEventListener('scroll', function() {  const scrolled = window.pageYOffset;  const heroSection = document.querySelector('.hero-section');  if (heroSection) {  heroSection.style.transform = &#96;translateY(${scrolled * 0.1}px)&#96;;  }  });  </script> <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML=&quot;window.__CF$cv$params={r:'98adf472b29082ad',t:'MTc1OTg0NTk0Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);&quot;;b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&amp;&amp;(document.onreadystatechange=e,c())}}}})();</script></body> </html></p>
